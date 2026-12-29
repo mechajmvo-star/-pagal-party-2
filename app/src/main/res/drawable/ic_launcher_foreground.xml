@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cartoon shadow -->
+    <path
+        android:fillColor="#441A0033"
+        android:pathData="M34,74 C34,50 42,38 54,38 C66,38 74,50 74,74 C74,82 65,86 54,86 C43,86 34,82 34,74 Z" />
+    <!-- Cute bean character body -->
+    <path
+        android:fillColor="#FFFF7A29"
+        android:pathData="M32,68 C32,46 41,36 54,36 C67,36 76,46 76,68 C76,78 67,83 54,83 C41,83 32,78 32,68 Z" />
+    <!-- Body glossy highlight -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M39,49 C41,42 47,39 52,39 C47,42 44,47 43,53 Z" />
+    <!-- Faceplate -->
+    <path
+        android:fillColor="#FFFFF3E0"
+        android:pathData="M40,56 C40,48 46,44 54,44 C62,44 68,48 68,56 C68,63 62,67 54,67 C46,67 40,63 40,56 Z" />
+    <!-- Expressive eyes -->
+    <path
+        android:fillColor="#FF1F1638"
+        android:pathData="M46.5,53.5 A2.5,3.5 0 1,0 51.5,53.5 A2.5,3.5 0 1,0 46.5,53.5 Z" />
+    <path
+        android:fillColor="#FF1F1638"
+        android:pathData="M56.5,53.5 A2.5,3.5 0 1,0 61.5,53.5 A2.5,3.5 0 1,0 56.5,53.5 Z" />
+    <!-- Eye sparkles -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M48,51.8 A1,1 0 1,0 50,51.8 A1,1 0 1,0 48,51.8 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M58,51.8 A1,1 0 1,0 60,51.8 A1,1 0 1,0 58,51.8 Z" />
+    <!-- Happy open laugh mouth -->
+    <path
+        android:fillColor="#FFFF2E63"
+        android:pathData="M48,59 C48,64 60,64 60,59 Z" />
+    <!-- Little waving arms -->
+    <path
+        android:fillColor="#FFFF7A29"
+        android:pathData="M26,56 C22,52 24,45 29,48 L36,55 L32,62 Z" />
+    <path
+        android:fillColor="#FFFF7A29"
+        android:pathData="M82,56 C86,52 84,45 79,48 L72,55 L76,62 Z" />
+    <!-- Golden party crown on head -->
+    <path
+        android:fillColor="#FFFFC400"
+        android:strokeColor="#FFE65100"
+        android:strokeWidth="1.4"
+        android:pathData="M39,39 L36,24 L47,31 L54,20 L61,31 L72,24 L69,39 Z" />
+    <!-- Crown gems -->
+    <path android:fillColor="#FFFF2E93" android:pathData="M52,33 A2,2 0 1,0 56,33 A2,2 0 1,0 52,33 Z" />
+    <path android:fillColor="#FF00E5FF" android:pathData="M43,34 A1.5,1.5 0 1,0 46,34 A1.5,1.5 0 1,0 43,34 Z" />
+    <path android:fillColor="#FF00E5FF" android:pathData="M62,34 A1.5,1.5 0 1,0 65,34 A1.5,1.5 0 1,0 62,34 Z" />
+</vector>

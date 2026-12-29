@@ -1,0 +1,6 @@
+{
+  "name": "PAGAL PARTY 2",
+  "description": "3D cartoon multiplayer party obstacle game with ragdoll physics, 30 levels, 5 modes, 12 funny characters, Nepali comedy voice lines, offline tournaments, and real LAN multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
